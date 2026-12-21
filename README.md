@@ -18,3 +18,13 @@ Source: `index.html` (picture), `audio/mix.py` (score and sound), `voice/` (narr
 fetch, grading, cues and checks), `raw/` and `assets/` (original and graded images), `fonts/` (OFL).
 
 Next: Chapter 5 · How to make smarter decisions.
+
+---
+
+# Chapter 5: How to make smarter decisions → [`chapter-5/`](chapter-5/)
+
+A 2 min 15 s chapter in the same style and voice: the six-question scarcity test, India's 2023 dark-pattern guidelines and the
+2025 self-audit, and the helpline call to action. The film is `chapter-5/scarcity-ch5_web.mp4` (web encode, under 100 MB), with
+`poster.jpg`, `subtitles_en.srt`, `TREATMENT.md`, `FACTS.md`, `SOURCES.md`, `CREDITS` and a one-command `build.sh` in the same folder.
+
+Next: Ending · The clock was never real.
