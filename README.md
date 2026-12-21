@@ -1,0 +1,20 @@
+# The Psychology of Scarcity · Chapter 4: How industries manufacture scarcity
+
+A 2 min 33 s documentary chapter (1920×1080, 24 fps, English, female narration), made in code: a Canvas page (`index.html`)
+rendered frame by frame, with an original score and synthesised sound mixed in `audio/mix.py`.
+
+| File | What it is |
+|---|---|
+| `scarcity-ch4_web.mp4` | the film (web encode, under 100 MB) |
+| `poster.jpg` | poster frame |
+| `subtitles_en.srt` | English subtitles (also burned into the picture) |
+| `TREATMENT.md` | structure, shot list as built, score and sound plan |
+| `FACTS.md` | every factual claim and its source |
+| `SOURCES.md`, `SOURCES.jsonl` | every image, its licence, source page and where it appears |
+| `CREDITS` | credits for images, voice, music samples and fonts |
+| `build.sh` | rebuilds the film in one command (needs the Lemo-Opuscar library; set `LIB`) |
+
+Source: `index.html` (picture), `audio/mix.py` (score and sound), `voice/` (narration lines and audio), `tools/` (image
+fetch, grading, cues and checks), `raw/` and `assets/` (original and graded images), `fonts/` (OFL).
+
+Next: Chapter 5 · How to make smarter decisions.
