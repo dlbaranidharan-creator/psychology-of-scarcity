@@ -27,4 +27,13 @@ A 2 min 15 s chapter in the same style and voice: the six-question scarcity test
 2025 self-audit, and the helpline call to action. The film is `chapter-5/scarcity-ch5_web.mp4` (web encode, under 100 MB), with
 `poster.jpg`, `subtitles_en.srt`, `TREATMENT.md`, `FACTS.md`, `SOURCES.md`, `CREDITS` and a one-command `build.sh` in the same folder.
 
-Next: Ending · The clock was never real.
+Next: Ending · The clock was never real ([`ending/`](ending/)).
+
+---
+
+# Ending: The clock was never real → [`ending/`](ending/)
+
+A 1 min 17 s close to the series in the same style and voice: the cold open's timer runs out and restarts, the script's
+white-on-black card, the series ident, the call to action and the teaser for the next episode, The Psychology of "FREE".
+The film is `ending/scarcity-end.mp4`, with `poster.jpg`, `subtitles_en.srt`, `TREATMENT.md`, `FACTS.md`, `SOURCES.md`,
+`CREDITS` and a one-command `build.sh` in the same folder.
