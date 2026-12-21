@@ -37,3 +37,13 @@ A 1 min 17 s close to the series in the same style and voice: the cold open's ti
 white-on-black card, the series ident, the call to action and the teaser for the next episode, The Psychology of "FREE".
 The film is `ending/scarcity-end.mp4`, with `poster.jpg`, `subtitles_en.srt`, `TREATMENT.md`, `FACTS.md`, `SOURCES.md`,
 `CREDITS` and a one-command `build.sh` in the same folder.
+
+---
+
+# Cold Open: 11:58 PM → [`cold-open/`](cold-open/)
+
+A 1 min 19.5 s opening in the same style: Karthik's midnight video call with Divya over a sale page (price drop, stock badge,
+viewer count, countdown), the purchase, a freeze into silence, the narrator's "close to what?", the timer restarting on refresh,
+and the series title. Voices: Kokoro `hm_psi` (Karthik), `hf_alpha` (Divya), `af_heart` (narrator). The film is
+`cold-open/scarcity-open.mp4`, with `poster.jpg`, `subtitles_en.srt`, `TREATMENT.md`, `FACTS.md`, `SOURCES.md`, `CREDITS` and a
+one-command `build.sh` in the same folder.
